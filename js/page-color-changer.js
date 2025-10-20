@@ -12,15 +12,15 @@ window.onload = function () {
     const b = blue.value;  // blue value
 
     // set the new color
-    body.style.backgroundColor = 'rgb(${r}, ${g}, ${b})';
+    page.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
 
-    // show the current color 
-    console.log('Color changed to rgb(${r}, ${g}, ${b})');
+    // show the current color
+    console.log(`Color changed to rgb(${r}, ${g}, ${b})`);
     }
  // Run the function 
      red.addEventListener('input', changeColor);
-  green.addEventListener('input', changeColor);
-  blue.addEventListener('input', changeColor);
+     green.addEventListener('input', changeColor);
+     blue.addEventListener('input', changeColor);
 
   // refresh the color
   changeColor();
