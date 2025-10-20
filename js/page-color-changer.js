@@ -17,4 +17,11 @@ window.onload = function () {
     // show the current color 
     console.log('Color changed to rgb(${r}, ${g}, ${b})');
     }
+ // Run the function 
+     red.addEventListener('input', changeColor);
+  green.addEventListener('input', changeColor);
+  blue.addEventListener('input', changeColor);
+
+  // refresh the color
+  changeColor();
 };
